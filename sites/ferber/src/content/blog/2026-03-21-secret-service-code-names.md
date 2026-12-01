@@ -120,3 +120,7 @@ Plus, there's something humanizing about it. Behind the security details, the ar
 It's one of those small, distinctly American traditions that makes you appreciate the quirky humanity embedded in even the most serious institutions.
 
 *Know any great Secret Service code name trivia I missed? Drop it in the comments below.*
+
+---
+
+*Update, November 30, 2026: The code names listed above for the 47th administration come from unofficial reports I gathered while researching this post. The Secret Service doesn't publish or confirm the code names of the people it currently protects, and I haven't found an official source for these, so please treat them as unconfirmed. That includes "Better Half" for Usha Vance, which a reader asked about.*
