@@ -5,7 +5,9 @@ tags: [python, rust, kali, learning]
 thumbnail-img: /assets/img/learning-series-follow-through.webp
 ---
 
-![Three notebooks on a desk, two with writing, one still blank](/assets/img/learning-series-follow-through.webp)
+![An open spiral notebook with handwritten notes and a pen on a dark wooden desk](/assets/img/learning-series-follow-through.webp)
+
+*Photo by [Gabriel Cox](https://unsplash.com/@pendulumphotographs) on [Unsplash](https://unsplash.com)*
 
 # The Learning Series, Nine Months Later
 

@@ -5,7 +5,9 @@ tags: [homelab, pfsense, networking, firewall]
 thumbnail-img: /assets/img/pfsense-netgate.webp
 ---
 
-![A compact network appliance at the front of a homelab rack](/assets/img/pfsense-netgate.webp)
+![A network firewall appliance with Ethernet cables](/assets/img/pfsense-netgate.webp)
+
+*Photo by [Stephen Phillips - Hostreviews.co.uk](https://unsplash.com/@hostreviews) on [Unsplash](https://unsplash.com)*
 
 # pfSense on a Netgate 4200
 

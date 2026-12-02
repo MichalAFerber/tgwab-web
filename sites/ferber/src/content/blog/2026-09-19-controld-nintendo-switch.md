@@ -2,7 +2,12 @@
 title: "Control D on a Nintendo Switch: Bedtime, Filters, and Logs"
 description: "How I use Control D to turn my daughter's internet off at night, filter what she can reach, and log what her devices ask for, Nintendo Switch included."
 tags: [dns, homelab, privacy, networking, how-to]
+thumbnail-img: /assets/img/controld-switch.webp
 ---
+
+![A Nintendo Switch held in two hands, with an orange Joy-Con on the left and a blue one on the right](/assets/img/controld-switch.webp)
+
+*Photo by [Alvaro Reyes](https://unsplash.com/@alvarordesign) on [Unsplash](https://unsplash.com)*
 
 # Control D on a Nintendo Switch: Bedtime, Filters, and One Activity Log
 

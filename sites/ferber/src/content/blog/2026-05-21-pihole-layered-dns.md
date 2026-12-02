@@ -5,7 +5,9 @@ tags: [pi-hole, unbound, dns, homelab, cloudflare]
 thumbnail-img: /assets/img/pihole-layered-dns.webp
 ---
 
-![Layered network diagram as physical stacked glass plates](/assets/img/pihole-layered-dns.webp)
+![A Raspberry Pi 4 board on a dark surface, seen from above at an angle](/assets/img/pihole-layered-dns.webp)
+
+*Photo by [Jainath Ponnala](https://unsplash.com/@jainath) on [Unsplash](https://unsplash.com)*
 
 # Pi-hole in a Layered DNS Architecture
 

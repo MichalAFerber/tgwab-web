@@ -5,7 +5,9 @@ tags: [dns, linux, macos, history, networking]
 thumbnail-img: /assets/img/hosts-file.webp
 ---
 
-![Printed network directory beside a laptop](/assets/img/hosts-file.webp)
+![Two stacked yellow Auckland 2004 Yellow Pages telephone directories, A to K and L to Z](/assets/img/hosts-file.webp)
+
+*Photo by [Andrew Sullivan](https://commons.wikimedia.org/wiki/User:Kabl00ey) on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Auckland_Yellow_pages.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)*
 
 # The Real Story Behind the HOSTS File
 
