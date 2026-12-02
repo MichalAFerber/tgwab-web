@@ -11,16 +11,18 @@ there is no migration step to run from here.
 ## The pipeline
 
 ```
-~/Obsidian/Obsidian-Master/blog/posts/    ──┐
-~/Obsidian/Obsidian-Master/blog/images/   ──┤   intranet.mykk.foo
-~/Obsidian/Obsidian-Master/blog/badges/   ──┤   scripts/publish.sh blog
-~/Obsidian/Obsidian-Master/blog/certs/    ──┘            │
+~/Obsidian/Obsidian-Master/blog/posts/    ──┐   intranet.mykk.foo
+~/Obsidian/Obsidian-Master/blog/images/   ──┘   scripts/publish.sh blog
+                                                         │
                                                          ▼
                         sites/ferber/src/content/blog/*.md
                         sites/ferber/public/assets/img/
-                        sites/ferber/public/assets/badges/
-                        sites/ferber/public/assets/certs/
 ```
+
+Certificates and badges are not published. They left the public sites on 2026-12-02.
+`publish.sh` still syncs `blog/badges/` and `blog/certs/` into
+`sites/ferber/public/assets/badges/` and `assets/certs/` when those vault folders
+exist, so keep them out of the vault's `blog/` folder.
 
 The publisher is `scripts/publish.sh` in **`MichalAFerber/intranet.mykk.foo`**, not
 in this repo. Run it from a clone of that repo:
@@ -39,13 +41,12 @@ already point at the vault and at `~/GitHub/tgwab-web`.
 ### What the script does, in order
 
 1. **Pulls** `tgwab-web` with `--ff-only` on the target branch.
-2. **Rsyncs** posts (`*.md` only) and the image, badge, and certificate directories.
+2. **Rsyncs** posts (`*.md` only) and the image directory.
    The flags are `-av --delete --max-size=95m`.
 3. **Normalizes** each synced post in place:
    - deletes a `layout: post` front-matter line (defense in depth — the schema does
      not accept it, and no current post has one);
-   - rewrites `](../images/…` to `](/assets/img/…`, `](../badges/…` to
-     `](/assets/badges/…`, and `](../certs/…` to `](/assets/certs/…`.
+   - rewrites `](../images/…` to `](/assets/img/…`.
 4. **Validates** by running `pnpm --filter @tgwab/ferber build`. A schema violation
    fails the build here, before anything is committed.
 5. **Commits** as `Sync blog posts from Obsidian (<timestamp>)` and pushes.
@@ -95,7 +96,7 @@ thumbnail-img: /assets/img/my-image.webp        # optional
 to `thumbnail-img`; the index prefers `heroImage`, falls back to `thumbnail-img`,
 and finally to `/img/post-build.svg`.
 
-### Images, badges, and certificates — mind the asymmetry
+### Images — mind the asymmetry
 
 The two positions use different path forms, and the sync only rewrites one of them:
 
@@ -106,9 +107,9 @@ The two positions use different path forms, and the sync only rewrites one of th
   `/assets/img/foo.webp`. **Nothing rewrites front matter.** A relative value there
   ships broken. Every current post uses the absolute form.
 
-The files themselves go in `~/Obsidian/Obsidian-Master/blog/images/` (and
-`blog/badges/`, `blog/certs/`). Do not add them to `sites/ferber/public/assets/`
-by hand; `--delete` will remove anything that is not in the vault.
+The files themselves go in `~/Obsidian/Obsidian-Master/blog/images/`. Do not add
+them to `sites/ferber/public/assets/` by hand; `--delete` will remove anything that
+is not in the vault.
 
 ### Drafting
 
