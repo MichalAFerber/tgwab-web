@@ -4,7 +4,6 @@
 # re-dated, so the original dated URL 404s and must point at the live post.
 # Remaining 404s (old Jekyll tag/category/pagination URLs) get appended from the
 # GSC "Not found (404)" export — they can't be derived from the repo.
-/2020-01-01-sip-ssca-certification/ /2020-01-02-sip-ssca-certification/ 301
 /2024-07-22-hello-world/ /2024-07-23-hello-world/ 301
 /2025-07-30-install-and-use-net-tools-ubuntu/ /2025-07-31-install-and-use-net-tools-ubuntu/ 301
 /2025-08-11-visionpay_ai_powered_payments/ /2025-08-12-visionpay_ai_powered_payments/ 301
@@ -26,3 +25,15 @@
 
 # The Jekyll site's feed (jekyll-feed) was /feed.xml; its subscribers move to the RSS feed.
 /feed.xml /rss.xml 301
+
+# Certification posts, removed 2026-12-02 when certificates and badges left the
+# public sites. Each goes to the About page, and so does the SIP post's old
+# date-variant, so no chain ends at a 404.
+/2019-01-10-milestone-certified-integration-technician-mcit/ /about/ 301
+/2020-01-01-sip-ssca-certification/ /about/ 301
+/2020-01-02-sip-ssca-certification/ /about/ 301
+/2020-12-31-microsoft-cloud-skills-challenge/ /about/ 301
+/2021-06-07-microsoft-certified-azure-fundamentals/ /about/ 301
+/2021-09-26-mosyle-certified-admin/ /about/ 301
+/2023-03-22-microsoft-365-certified-teams-administrator-associate/ /about/ 301
+/2024-01-21-mailerlite-expert/ /about/ 301
