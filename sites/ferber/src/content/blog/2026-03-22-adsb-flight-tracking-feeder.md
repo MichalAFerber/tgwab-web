@@ -1,6 +1,6 @@
 ---
 title: "Running an ADS-B Feeder on a Raspberry Pi"
-description: "A Raspberry Pi and a cheap SDR dongle as a flight tracking station — feeding three networks, earning free premium subscriptions, and spotting military aircraft."
+description: "A Raspberry Pi and a cheap SDR dongle as a flight tracking station — feeding four networks, earning free premium subscriptions, and spotting military aircraft."
 tags: [homelab, raspberry-pi, adsb, aviation, sdr, flight-tracking]
 thumbnail-img: /assets/img/adsbexchange.webp
 ---
@@ -32,9 +32,9 @@ The hardware is remarkably simple:
 
 The Pi sits near a window with the antenna positioned as high as possible for clear line of sight to the sky. From my location near Florence Regional Airport (KFLO) at about 75 feet elevation, I typically see aircraft out to 200–250 nautical miles at cruising altitude.
 
-## Feeding Three Networks from One Pi
+## Feeding Four Networks from One Pi
 
-The real magic is that a single SDR dongle can feed multiple flight tracking networks simultaneously. My Pi runs three services:
+The real magic is that a single SDR dongle can feed multiple flight tracking networks simultaneously. My Pi runs four services:
 
 ### ADSBexchange
 
@@ -50,7 +50,11 @@ FR24 is the most popular flight tracking platform in the world, and feeding it i
 
 FlightAware runs on **piaware**, their dedicated feeder software, alongside **dump1090-fa** for a local map view. Their stats page shows your feeder's performance over time — message rates, aircraft count, position accuracy.
 
-All three services run simultaneously without conflict. The SDR dongle captures the raw radio data once, and readsb shares that decoded data with FR24 and piaware through local network ports.
+### map.flights
+
+map.flights is a newer, free live flight tracker powered by a community network of ADS-B receivers. It's the simplest one to add: if you're already running readsb, it's just one extra line in the readsb configuration — nothing new gets installed. Each station gets a public profile showing its range, positions, and the aircraft it picked up. Here's [my station, KK.Florence.SC](https://map.flights/s/station-4836).
+
+All four services run simultaneously without conflict. The SDR dongle captures the raw radio data once, and readsb shares that decoded data with FR24 and piaware through local network ports.
 
 **One tip:** If you're feeding multiple networks, disable MLAT (multilateration) on FlightRadar24 to avoid conflicts with ADSBexchange and FlightAware's MLAT calculations.
 
@@ -100,7 +104,27 @@ sudo dpkg -i flightaware-apt-repository_1.2_all.deb
 sudo apt update && sudo apt install -y piaware dump1090-fa
 ```
 
-### 4. Verify All Services
+### 4. Add map.flights
+
+If you're running readsb, adding map.flights is one extra connector line — nothing gets reinstalled, and your other feeds keep running.
+
+First, create a station under [My stations](https://map.flights/stations/mine) on map.flights. You name the antenna, click where it stands on the map, and get a UUID that tells map.flights the positions are yours. An email and a password is all the account needs.
+
+Then add this line to `NET_OPTIONS` in `/etc/default/readsb`, replacing `<uuid>` with your own UUID:
+
+```bash
+--net-connector=feed.map.flights,30004,beast_reduce_plus_out,uuid=<uuid>
+```
+
+Restart readsb:
+
+```bash
+sudo systemctl restart readsb
+```
+
+Your station should check in within a minute. The full instructions, including other decoders, are on the [map.flights build guide](https://map.flights/stations/build).
+
+### 5. Verify All Services
 
 ```bash
 sudo systemctl status readsb fr24feed piaware
@@ -117,6 +141,7 @@ Each network provides web interfaces to check your feeder's health:
 | ADSBexchange | `http://<pi-ip>/tar1090/` | [adsbexchange.com/myip](https://adsbexchange.com/myip) |
 | FlightRadar24 | `http://<pi-ip>:8754` | FlightRadar24 dashboard |
 | FlightAware | `http://<pi-ip>/dump1090-fa/` | [FlightAware stats page](https://www.flightaware.com/adsb/stats/) |
+| map.flights | `http://<pi-ip>/tar1090/` | Your station profile on [map.flights](https://map.flights/stations/mine) |
 
 ## Optimizing Range
 
@@ -146,6 +171,7 @@ The biggest risk is SD card failure — keep a backup of your config files and y
 - [ADSBexchange](https://www.adsbexchange.com/) — Community-driven, unfiltered tracking
 - [FlightRadar24](https://www.flightradar24.com/) — World's most popular flight tracker
 - [FlightAware](https://www.flightaware.com/) — Flight tracking with deep airline data
+- [map.flights](https://map.flights/) — Free live flight map fed by community ADS-B receivers
 - [RTL-SDR.com](https://www.rtl-sdr.com/) — SDR community and tutorials
 - [r/ADSB](https://www.reddit.com/r/ADSB/) — Active Reddit community
 
