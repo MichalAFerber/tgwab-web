@@ -5,7 +5,9 @@ tags: [dotfiles, chezmoi, macos, linux, homelab]
 thumbnail-img: /assets/img/chezmoi-fleet.webp
 ---
 
-![Two matching laptops on a desk, each with the same stack of blank cards](/assets/img/chezmoi-fleet.webp)
+![Three desktop monitors in a row on a long white desk in a bright office](/assets/img/chezmoi-fleet.webp)
+
+*Photo by [RUT MIIT](https://unsplash.com/@rutmiit) on [Unsplash](https://unsplash.com)*
 
 # chezmoi for the Fleet
 

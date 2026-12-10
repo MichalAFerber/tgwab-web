@@ -5,7 +5,9 @@ tags: [web, javascript, productivity, self-hosted, how-to]
 thumbnail-img: /assets/img/developer-resource-directory.webp
 ---
 
-![Developer resource directory on a workstation](/assets/img/developer-resource-directory.webp)
+![A straight-on grid of dark wooden card-catalog drawers with brass label holders and handles](/assets/img/developer-resource-directory.webp)
+
+*Photo by [Erol Ahmed](https://unsplash.com/@erol) on [Unsplash](https://unsplash.com)*
 
 # How I'd Build a One-Page Developer Resource Directory
 

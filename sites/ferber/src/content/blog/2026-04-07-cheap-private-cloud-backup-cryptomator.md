@@ -5,7 +5,9 @@ tags: [cryptomator, webdav, backup, encryption, privacy, rclone, homelab]
 thumbnail-img: /assets/img/cryptomator-webdav-backup.webp
 ---
 
-![Encrypted backup](/assets/img/cryptomator-webdav-backup.webp)
+![A portable SSD with a red band on a dark wooden desk beside keys and a pen](/assets/img/cryptomator-webdav-backup.webp)
+
+*Photo by [Sandisk](https://unsplash.com/@sandisk) on [Unsplash](https://unsplash.com)*
 
 # Cheap, Private Cloud Backup with WebDAV + Cryptomator
 

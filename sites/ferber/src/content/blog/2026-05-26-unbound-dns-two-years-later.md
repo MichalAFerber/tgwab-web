@@ -5,7 +5,9 @@ tags: [unbound, dns, homelab, proxmox, linux]
 thumbnail-img: /assets/img/unbound-redundant-dns.webp
 ---
 
-![Two single-board computers on a homelab shelf](/assets/img/unbound-redundant-dns.webp)
+![Open server racks with orange cables and green status lights in a server room](/assets/img/unbound-redundant-dns.webp)
+
+*Photo by [Kevin Ache](https://unsplash.com/@kevinache) on [Unsplash](https://unsplash.com)*
 
 # Unbound DNS, Two Years Later: From Dual Pis to Proxmox VMs
 

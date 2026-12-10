@@ -5,7 +5,9 @@ tags: [ffmpeg, gif, webp, how-to, video]
 thumbnail-img: /assets/img/ffmpeg-tiktok-to-gif.webp
 ---
 
-![Film strip becoming a square GIF frame](/assets/img/ffmpeg-tiktok-to-gif.webp)
+![A laptop on a white desk showing video-editing software, with a camera lens in the foreground against a red wall](/assets/img/ffmpeg-tiktok-to-gif.webp)
+
+*Photo by [TheRegisti](https://unsplash.com/@theregisti) on [Unsplash](https://unsplash.com)*
 
 # Stop Using a Screen Recorder to Make GIFs
 

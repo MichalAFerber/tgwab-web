@@ -5,7 +5,9 @@ tags: [macos, linux, dotfiles, git, productivity]
 thumbnail-img: /assets/img/new-dev-starter-pack.webp
 ---
 
-![Clean workstation with a coffee mug and an open laptop](/assets/img/new-dev-starter-pack.webp)
+![A clean wooden desk with an ultrawide monitor, a laptop on a stand, speakers and plants](/assets/img/new-dev-starter-pack.webp)
+
+*Photo by [Luke Peters](https://unsplash.com/@lukepeters) on [Unsplash](https://unsplash.com)*
 
 # A New Dev Starter Pack (2026)
 

@@ -5,7 +5,9 @@ tags: [msp, microsoft-365, dns, gdap, consulting]
 thumbnail-img: /assets/img/msp-without-client-names.webp
 ---
 
-![Two stacks of unlabeled folders on a desk, one under a lock, one under a visitor badge](/assets/img/msp-without-client-names.webp)
+![A bright open-plan office with rows of desks, monitors and laptops](/assets/img/msp-without-client-names.webp)
+
+*Photo by [TECNIC Bioprocess Solutions](https://unsplash.com/@tecnic) on [Unsplash](https://unsplash.com)*
 
 # An MSP Without Client Names
 

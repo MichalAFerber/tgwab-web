@@ -5,7 +5,9 @@ tags: [macos, zsh, bash, shell, dotfiles, how-to]
 thumbnail-img: /assets/img/macos-shell-config.webp
 ---
 
-![Terminal](/assets/img/macos-shell-config.webp)
+![A laptop on a dark desk with its keyboard glowing orange and pink in the dark](/assets/img/macos-shell-config.webp)
+
+*Photo by [amt8u](https://unsplash.com/@amt8u) on [Unsplash](https://unsplash.com)*
 
 # Where macOS Keeps Its Shell Config Files
 

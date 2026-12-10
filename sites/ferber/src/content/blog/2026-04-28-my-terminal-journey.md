@@ -5,7 +5,9 @@ tags: [terminal, ghostty, starship, macos, command-line, memoir]
 thumbnail-img: /assets/img/terminal-journey-dos-to-ghostty.webp
 ---
 
-![Retro computing](/assets/img/terminal-journey-dos-to-ghostty.webp)
+![A vintage grey CRT monitor on a desk, with a soft out-of-focus workshop behind it](/assets/img/terminal-journey-dos-to-ghostty.webp)
+
+*Photo by [Niklas König](https://unsplash.com/@nottwentyseven) on [Unsplash](https://unsplash.com)*
 
 # My Terminal Journey: From the 1995 DOS Prompt to Ghostty + Starship
 

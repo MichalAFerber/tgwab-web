@@ -5,7 +5,9 @@ tags: [chrome-extension, cloudflare, workers, d1, products]
 thumbnail-img: /assets/img/resizewizard.webp
 ---
 
-![Browser windows snapping to a grid on a desk](/assets/img/resizewizard.webp)
+![The ResizeWizard popup in light mode and dark mode side by side, showing the current window size, quick resize presets and custom size fields](/assets/img/resizewizard.webp)
+
+*ResizeWizard on the [Chrome Web Store](https://chromewebstore.google.com/detail/resizewizard-%E2%80%94-window-res/hjaaejifggdkmnpciiibiholphdehomj)*
 
 # ResizeWizard: Building and Launching a Chrome Extension
 

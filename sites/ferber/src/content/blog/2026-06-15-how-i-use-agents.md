@@ -5,7 +5,9 @@ tags: [agents, devops, automation, homelab]
 thumbnail-img: /assets/img/how-i-use-agents.webp
 ---
 
-![A wooden job board with blank nameplates, one still being written](/assets/img/how-i-use-agents.webp)
+![A conductor with raised arms leading an orchestra, with the backs of audience members in the foreground](/assets/img/how-i-use-agents.webp)
+
+*Photo by [Pierre Goiffon](https://unsplash.com/@pir) on [Unsplash](https://unsplash.com)*
 
 # How I Use Agents
 

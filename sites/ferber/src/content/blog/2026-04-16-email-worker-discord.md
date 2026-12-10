@@ -5,7 +5,9 @@ tags: [cloudflare, workers, email, discord, devops]
 thumbnail-img: /assets/img/email-worker-discord.webp
 ---
 
-![A webhook flowing from an envelope into a chat pane](/assets/img/email-worker-discord.webp)
+![A hand holding a smartphone against a soft blurred background](/assets/img/email-worker-discord.webp)
+
+*Photo by [Jae Park](https://unsplash.com/@jaehunpark) on [Unsplash](https://unsplash.com)*
 
 # One Worker, Many Domains: Inbound Email to Discord
 

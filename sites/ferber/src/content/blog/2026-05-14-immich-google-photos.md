@@ -5,7 +5,9 @@ tags: [immich, self-hosted, photos, wasabi, docker]
 thumbnail-img: /assets/img/immich-photos.webp
 ---
 
-![A wall of photographs on a sunlit table](/assets/img/immich-photos.webp)
+![Instant photo prints scattered across a white surface](/assets/img/immich-photos.webp)
+
+*Photo by [Rirri](https://unsplash.com/@rirri01) on [Unsplash](https://unsplash.com)*
 
 # Immich: The Google Photos Replacement I Actually Run
 

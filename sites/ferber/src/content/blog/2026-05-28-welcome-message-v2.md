@@ -5,7 +5,9 @@ tags: [linux, macos, fastfetch, dotfiles, homelab]
 thumbnail-img: /assets/img/welcome-message-v2.webp
 ---
 
-![Terminal showing a system fetch on login](/assets/img/welcome-message-v2.webp)
+![Warm light glowing through an arched doorway at the end of a dark hallway](/assets/img/welcome-message-v2.webp)
+
+*Photo by [Peter Herrmann](https://unsplash.com/@tama66) on [Unsplash](https://unsplash.com)*
 
 # Welcome Message v2: Fleet Deployment
 

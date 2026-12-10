@@ -5,7 +5,9 @@ tags: [mega, cloud-storage, rclone, webdav, how-to]
 thumbnail-img: /assets/img/mega-files-on-demand.webp
 ---
 
-![Cloud storage](/assets/img/mega-files-on-demand.webp)
+![A laptop on a wooden desk with a portable SSD and SD cards beside it](/assets/img/mega-files-on-demand.webp)
+
+*Photo by [Samsung Memory](https://unsplash.com/@samsungmemory) on [Unsplash](https://unsplash.com)*
 
 # How to Get Files On-Demand with MEGA
 

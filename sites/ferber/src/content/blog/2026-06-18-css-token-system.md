@@ -5,7 +5,9 @@ tags: [css, design-tokens, astro, frontend]
 thumbnail-img: /assets/img/css-token-system.webp
 ---
 
-![Paint swatches labeled with CSS variable names](/assets/img/css-token-system.webp)
+![A fan of brightly colored paper swatches arranged in a circle on a gray table](/assets/img/css-token-system.webp)
+
+*Photo by [Andy Brown](https://unsplash.com/@basallt) on [Unsplash](https://unsplash.com)*
 
 # Designing a Multi-Site CSS Token System
 

@@ -5,7 +5,9 @@ tags: [kali, linux, learning, homelab, security]
 thumbnail-img: /assets/img/kali-linux-curriculum.webp
 ---
 
-![A laptop on a desk showing a green terminal, with a small unlabeled network of blank boxes beside it](/assets/img/kali-linux-curriculum.webp)
+![A red padlock resting on a laptop keyboard lit green](/assets/img/kali-linux-curriculum.webp)
+
+*Photo by [FlyD](https://unsplash.com/@flyd2069) on [Unsplash](https://unsplash.com)*
 
 # Kali Linux for the Homelab: A Curriculum
 

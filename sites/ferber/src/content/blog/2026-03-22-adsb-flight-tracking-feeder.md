@@ -2,10 +2,10 @@
 title: "Running an ADS-B Feeder on a Raspberry Pi"
 description: "A Raspberry Pi and a cheap SDR dongle as a flight tracking station — feeding four networks, earning free premium subscriptions, and spotting military aircraft."
 tags: [homelab, raspberry-pi, adsb, aviation, sdr, flight-tracking]
-thumbnail-img: /assets/img/adsbexchange.webp
+thumbnail-img: /assets/img/adsb-map-flights-station.webp
 ---
 
-![ADSB Exchange Feed Client](/assets/img/adsbexchange.webp)
+![My map.flights station page for KK.Florence.SC, showing a 59 nautical mile range record](/assets/img/adsb-map-flights-station.webp)
 
 # Flight Tracking from My Backyard: Running an ADS-B Feeder on a Raspberry Pi
 

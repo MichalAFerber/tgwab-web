@@ -5,7 +5,9 @@ tags: [astro, jekyll, blog, migration, javascript]
 thumbnail-img: /assets/img/jekyll-to-astro.webp
 ---
 
-![Old typesetting blocks beside a modern static-site build](/assets/img/jekyll-to-astro.webp)
+![Screenshots of the Astro blog example: a blog index with post cards titled "Markdown Style Guide", next to article pages, on a dark blue background](/assets/img/jekyll-to-astro.webp)
+
+*Image from the [Astro blog example](https://github.com/withastro/astro/tree/main/examples/blog), [MIT](https://github.com/withastro/astro/blob/main/LICENSE)*
 
 # Migrating a Jekyll Blog to Astro, 67 Posts, One Script
 

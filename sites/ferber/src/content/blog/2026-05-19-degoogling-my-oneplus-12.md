@@ -5,7 +5,9 @@ tags: [android, privacy, foss, f-droid, homelab]
 thumbnail-img: /assets/img/degoogling-android-phone.webp
 ---
 
-![Android phone with privacy sticker, paper map, and wired earbuds](/assets/img/degoogling-android-phone.webp)
+![A smartphone lying on a wooden table beside a cup of black coffee](/assets/img/degoogling-android-phone.webp)
+
+*Photo by [Clay Banks](https://unsplash.com/@claybanks) on [Unsplash](https://unsplash.com)*
 
 # De-Googling My OnePlus 12
 

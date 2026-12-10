@@ -5,7 +5,9 @@ tags: [personal, philosophy, faith]
 thumbnail-img: /assets/img/great-awakening.webp
 ---
 
-![Cave opening onto a sunlit landscape](/assets/img/great-awakening.webp)
+![The view from inside a dark cave, looking out at green trees in daylight](/assets/img/great-awakening.webp)
+
+*Photo by [Dennis Vu](https://unsplash.com/@dnis_hoang) on [Unsplash](https://unsplash.com)*
 
 # The Cave Still Explains Too Much
 

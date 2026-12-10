@@ -5,7 +5,9 @@ tags: [homelab, jellyfin, booklore, plex, media]
 thumbnail-img: /assets/img/jellyfin-books-and-downloads.webp
 ---
 
-![A wooden shelf holding a row of unlabeled books and a small stack of discs beside a compact computer](/assets/img/jellyfin-books-and-downloads.webp)
+![An e-reader lying on a dark wooden table beside a mug](/assets/img/jellyfin-books-and-downloads.webp)
+
+*Photo by [@felirbe](https://unsplash.com/@felirbe) on [Unsplash](https://unsplash.com)*
 
 # Jellyfin for the Books and the Downloads
 

@@ -5,7 +5,9 @@ tags: [astro, monorepo, cloudflare, design-system, web]
 thumbnail-img: /assets/img/one-repo-five-sites.webp
 ---
 
-![Five small buildings sharing one foundation](/assets/img/one-repo-five-sites.webp)
+![A diagram titled "Monorepos explained" comparing one monorepo holding several projects with a multi-repo layout of separate repositories](/assets/img/one-repo-five-sites.webp)
+
+*Image from [Department of Product](https://departmentofproduct.substack.com/p/knowledge-series-32-whats-a-monorepo)*
 
 # One Repo, Five Sites
 

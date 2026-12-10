@@ -5,7 +5,9 @@ tags: [outlook, android, microsoft-365, how-to, exchange]
 thumbnail-img: /assets/img/outlook-android-shared-mailbox.webp
 ---
 
-![Adding a shared mailbox on Android](/assets/img/outlook-android-shared-mailbox.webp)
+![A hand holding an Android phone with its notification panel open](/assets/img/outlook-android-shared-mailbox.webp)
+
+*Photo by [Andrey Matveev](https://unsplash.com/@zelebb) on [Unsplash](https://unsplash.com)*
 
 # Adding a Shared Mailbox in Outlook for Android
 

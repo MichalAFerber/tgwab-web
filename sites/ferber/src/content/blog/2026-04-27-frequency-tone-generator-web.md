@@ -5,7 +5,9 @@ tags: [javascript, audio, open-source, tools]
 thumbnail-img: /assets/img/frequency-tone-generator-web.webp
 ---
 
-![Headphones and a tuning fork on a wooden desk beside a closed laptop](/assets/img/frequency-tone-generator-web.webp)
+![A bench oscilloscope showing a square wave on its screen](/assets/img/frequency-tone-generator-web.webp)
+
+*Photo by [Doug Baney](https://unsplash.com/@dougbaney) on [Unsplash](https://unsplash.com)*
 
 # A Tone Generator That Is Just a Page
 

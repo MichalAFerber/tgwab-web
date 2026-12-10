@@ -5,7 +5,9 @@ tags: [privacy, proton, agents, mcp, email]
 thumbnail-img: /assets/img/proton-mail-mcp.webp
 ---
 
-![A sealed envelope on a desk next to a wrench](/assets/img/proton-mail-mcp.webp)
+![The Proton Mail Bridge app showing accounts and mailbox details (IMAP hostname, port, username and password) for connecting an email client](/assets/img/proton-mail-mcp.webp)
+
+*Image: [Proton](https://proton.me/mail/bridge)*
 
 # Proton Mail as an MCP
 

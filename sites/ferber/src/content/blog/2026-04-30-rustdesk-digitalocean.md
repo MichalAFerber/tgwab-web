@@ -5,7 +5,9 @@ tags: [rustdesk, digitalocean, self-hosted, docker, remote-desktop]
 thumbnail-img: /assets/img/rustdesk-digitalocean.webp
 ---
 
-![Remote desktop session on a dark workstation](/assets/img/rustdesk-digitalocean.webp)
+![A black and brown headset with a boom microphone in front of an open laptop on a desk](/assets/img/rustdesk-digitalocean.webp)
+
+*Photo by [Petr Macháček](https://unsplash.com/@machec) on [Unsplash](https://unsplash.com)*
 
 # RustDesk on DigitalOcean: The Reserved-IP UDP Gotcha
 

@@ -5,7 +5,9 @@ tags: [git, zsh, shell, dotfiles, productivity]
 thumbnail-img: /assets/img/git-aliases.webp
 ---
 
-![Laptop with a git log graph on screen](/assets/img/git-aliases.webp)
+![A backlit mechanical keyboard glowing red and blue on a dark desk](/assets/img/git-aliases.webp)
+
+*Photo by [Jack B](https://unsplash.com/@nervum) on [Unsplash](https://unsplash.com)*
 
 # Git Aliases and Shell Functions I Actually Use
 

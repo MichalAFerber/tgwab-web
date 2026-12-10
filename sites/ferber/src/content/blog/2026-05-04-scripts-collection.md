@@ -5,7 +5,9 @@ tags: [bash, python, powershell, automation, homelab, open-source]
 thumbnail-img: /assets/img/scripts-collection.webp
 ---
 
-![A wooden card catalog with one drawer open and a checked sticky note](/assets/img/scripts-collection.webp)
+![A hand holding up a yellow sticky note with "PYTHON" handwritten on it, with a blurred person and computer screens behind](/assets/img/scripts-collection.webp)
+
+*Photo by [Hitesh Choudhary](https://unsplash.com/@hiteshchoudhary) on [Unsplash](https://unsplash.com)*
 
 # The Scripts Repo: --dry-run or It Does Not Ship
 

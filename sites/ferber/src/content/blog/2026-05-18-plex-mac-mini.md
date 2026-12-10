@@ -5,7 +5,9 @@ tags: [homelab, plex, macos, media, backup]
 thumbnail-img: /assets/img/plex-mac-mini.webp
 ---
 
-![A small desktop computer on a shelf next to an external drive and unlabeled discs](/assets/img/plex-mac-mini.webp)
+![A Mac mini on a dark desk beside a white keyboard](/assets/img/plex-mac-mini.webp)
+
+*Photo by [Amanz](https://unsplash.com/@amanz) on [Unsplash](https://unsplash.com)*
 
 # Plex on a Mac Mini, Not a NAS App
 
