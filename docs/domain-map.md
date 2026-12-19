@@ -79,8 +79,7 @@ absolute and pinned.
 ## Not in this repo
 
 The wider estate—product domains (`resizewizard.app`, `textwizard.us`,
-`ipcow.com`, `mykk.us`, …), service sites (`fixdns.net` with `brokedns.com`
-301ing to it, `de-google.us` with `degoog.us` 301ing to it), client zones, and
+`ipcow.com`, `mykk.us`, …), service sites (`fixdns.net`), client zones, and
 mail-only zones—is mapped in `tgwab-standards/REGISTRY.md`, which names the repo
 that owns each one. This document covers only the domains `tgwab-web` builds or
 that redirect into them.
