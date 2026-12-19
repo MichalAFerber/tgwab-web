@@ -1,45 +1,11 @@
 ---
 import Layout from "@tgwab/ui/Layout.astro";
 
-const documents = {
-  amateurRadio: [
-    { label: "ARRL Membership", href: "https://kj4dia.me/docs/ARRL-Certificate-of-Membership.pdf" },
-    { label: "FCC License", href: "https://kj4dia.me/docs/KJ4DIA.pdf" },
-  ],
-  certifications: [
-    {
-      label: "Certified Healthcare Emergency Professional Master Level (CHEP)",
-      href: "https://kj4dia.me/docs/Certified-Healthcare-Emergency-Professional-Master-Level-(CHEP).pdf",
-    },
-  ],
-  fema: [
-    {
-      label: "FEMA IS-00100.HCb - Introduction to the Incident Command System, ICS 100",
-      href: "https://kj4dia.me/docs/FEMA-IS-100.HCb.pdf",
-    },
-    {
-      label: "FEMA IS-00120.a - An Introduction to Exercises",
-      href: "https://kj4dia.me/docs/FEMA-IS-120.a.pdf",
-    },
-    {
-      label: "FEMA IS-00200.HCa - ICS for Single Resources and Initial Action Incidents",
-      href: "https://kj4dia.me/docs/FEMA-IS-200.HCa.pdf",
-    },
-    {
-      label: "FEMA IS-00700.a - National Incident Management System (NIMS) An Introduction",
-      href: "https://kj4dia.me/docs/FEMA-IS-700.a.pdf",
-    },
-    {
-      label: "FEMA IS-00800.b - National Response Framework, An Introduction",
-      href: "https://kj4dia.me/docs/FEMA-IS-800.b.pdf",
-    },
-  ],
-};
-
 const links = {
   amateurRadio: [
     { label: "Charlotte D-Star Group", href: "https://charlottedstar.org/" },
     { label: "DMR-MARC Worldwide Network", href: "https://www.dmr-marc.net/" },
+    { label: "FCC License Search", href: "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp" },
     { label: "Florence Amateur Radio Club", href: "https://www.w4ulh.net/" },
     { label: "Mac Ham Radio", href: "https://machamradio.com/" },
     { label: "NE4SC Repeater Group", href: "https://ne4sc.org/" },
@@ -101,40 +67,6 @@ const links = {
     <div class="board">
       <div class="column">
         <article class="surface-card card">
-          <h3>Documents</h3>
-          <p>Professional certifications and licenses related to amateur radio and emergency communications.</p>
-        </article>
-
-        <article class="surface-card card">
-          <h4>Amateur Radio</h4>
-          <ul>
-            {documents.amateurRadio.map((item) => (
-              <li><a href={item.href} target="_blank" rel="noopener noreferrer">{item.label}</a></li>
-            ))}
-          </ul>
-        </article>
-
-        <article class="surface-card card">
-          <h4>Certifications</h4>
-          <ul>
-            {documents.certifications.map((item) => (
-              <li><a href={item.href} target="_blank" rel="noopener noreferrer">{item.label}</a></li>
-            ))}
-          </ul>
-        </article>
-
-        <article class="surface-card card">
-          <h4>FEMA Training</h4>
-          <ul>
-            {documents.fema.map((item) => (
-              <li><a href={item.href} target="_blank" rel="noopener noreferrer">{item.label}</a></li>
-            ))}
-          </ul>
-        </article>
-      </div>
-
-      <div class="column">
-        <article class="surface-card card">
           <h3>Links</h3>
           <p>Useful resources for amateur radio operators and emergency communications.</p>
         </article>
@@ -157,6 +89,9 @@ const links = {
           </ul>
         </article>
 
+      </div>
+
+      <div class="column">
         <article class="surface-card card">
           <h4>Flight Tracking</h4>
           <ul>
