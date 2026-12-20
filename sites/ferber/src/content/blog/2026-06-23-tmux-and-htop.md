@@ -5,7 +5,9 @@ tags: [tmux, linux, macos, cli, productivity]
 thumbnail-img: /assets/img/tmux-htop.webp
 ---
 
-![Split terminal session on a dark desk](/assets/img/tmux-htop.webp)
+![A person seen from behind at a monitor full of code in a dark blue-lit room](/assets/img/tmux-htop.webp)
+
+*Image by Innovalabs on [Pixabay](https://pixabay.com/photos/software-developer-web-developer-6521720/)*
 
 # tmux and htop Like a Pro
 

@@ -5,7 +5,9 @@ tags: [homelab, security, cloudflare, fail2ban, zero-trust]
 thumbnail-img: /assets/img/zero-trust-homelab.webp
 ---
 
-![Network closet with a small firewall appliance](/assets/img/zero-trust-homelab.webp)
+![A wall-mounted network cabinet with its door open, showing a router, switch and cables](/assets/img/zero-trust-homelab.webp)
+
+*Image by titosoft on [Pixabay](https://pixabay.com/photos/rack-cabinet-computing-router-hdd-554475/)*
 
 # Zero Trust at Home: Cloudflare WARP and Fail2ban
 

@@ -5,7 +5,9 @@ tags: [email, proton, dns, security, privacy]
 thumbnail-img: /assets/img/recovery-email.webp
 ---
 
-![A single brass key on a closed envelope](/assets/img/recovery-email.webp)
+![An old iron key resting on a sheet of faded handwritten script](/assets/img/recovery-email.webp)
+
+*Image by Pezibear on [Pixabay](https://pixabay.com/photos/letter-stationery-old-handwriting-637182/)*
 
 # Why I Own the Mailbox Domain
 

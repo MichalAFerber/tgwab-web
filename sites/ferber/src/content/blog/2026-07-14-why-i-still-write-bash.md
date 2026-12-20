@@ -5,7 +5,9 @@ tags: [bash, shell, automation, linux, homelab]
 thumbnail-img: /assets/img/bash-scripts.webp
 ---
 
-![Terminal with a shell script open](/assets/img/bash-scripts.webp)
+![Wrenches, pliers and other hand tools laid out in rows on a wooden board](/assets/img/bash-scripts.webp)
+
+*Image by adamr on [Pixabay](https://pixabay.com/photos/steel-old-iron-tool-wood-rusty-3298446/)*
 
 # Why I Still Write Bash Scripts in 2026
 

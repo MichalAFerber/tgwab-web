@@ -5,7 +5,9 @@ tags: [dns, cloudflare, security, domains, email]
 thumbnail-img: /assets/img/organizing-domains.webp
 ---
 
-![A wall of labeled keys, each a domain](/assets/img/organizing-domains.webp)
+![A wall of wooden card-catalog drawers with white label holders](/assets/img/organizing-domains.webp)
+
+*Photo by Watty62 on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Card_Filing_Cabinet.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
 
 # Organizing a Hundred Domains Without Losing the Plot
 

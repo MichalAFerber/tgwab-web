@@ -5,7 +5,9 @@ tags: [products, saas, cloudflare, caddy, storage]
 thumbnail-img: /assets/img/uploadwizard.webp
 ---
 
-![A laptop drop zone next to folders and a USB stick landing in a storage crate](/assets/img/uploadwizard.webp)
+![The UploadWizard share card on a dark background, with an upload icon and the words "White-label client file uploads"](/assets/img/uploadwizard.webp)
+
+*Image: [UploadWizard](https://uploadwizard.app/)*
 
 # UploadWizard: Client Files, Your Brand, Your Bucket
 

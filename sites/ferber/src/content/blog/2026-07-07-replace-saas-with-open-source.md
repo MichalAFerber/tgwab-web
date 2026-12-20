@@ -5,7 +5,9 @@ tags: [self-hosted, privacy, proton, foss, homelab]
 thumbnail-img: /assets/img/replace-saas.webp
 ---
 
-![Keys and a closed laptop on a wooden desk](/assets/img/replace-saas.webp)
+![A laptop showing a project dashboard behind a large green open-source logo, surrounded by logos of open-source tools such as OpenProject, Nextcloud, element, XWiki and Collabora Online](/assets/img/replace-saas.webp)
+
+*Image from [OpenProject](https://www.openproject.org/blog/2025/2025-10-14-open-source-software-public-sector/)*
 
 # Replacing Common SaaS With Tools I Control
 

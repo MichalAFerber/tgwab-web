@@ -5,7 +5,9 @@ tags: [programming, opinion, git, editorconfig]
 thumbnail-img: /assets/img/tabs-vs-spaces.webp
 ---
 
-![Code editor with indentation highlighted](/assets/img/tabs-vs-spaces.webp)
+![A close-up of a backlit laptop keyboard, softly out of focus](/assets/img/tabs-vs-spaces.webp)
+
+*Image by Pixies on [Pixabay](https://pixabay.com/photos/technology-keyboard-computing-785742/)*
 
 # Tabs vs Spaces, Again
 

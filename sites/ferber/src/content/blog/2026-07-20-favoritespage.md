@@ -5,7 +5,9 @@ tags: [products, privacy, javascript, cloudflare, open-source]
 thumbnail-img: /assets/img/favoritespage.webp
 ---
 
-![A laptop showing a grid of blank colorful tiles next to paper bookmark strips](/assets/img/favoritespage.webp)
+![The Favorites share card with a bookmark icon and the words "Your favorites. Every device. No account."](/assets/img/favoritespage.webp)
+
+*Image: [Favorites](https://favoritespage.us/)*
 
 # FavoritesPage: Shortcuts Only, One File
 

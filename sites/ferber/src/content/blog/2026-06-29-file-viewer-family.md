@@ -5,7 +5,9 @@ tags: [products, privacy, javascript, offline, web]
 thumbnail-img: /assets/img/file-viewer-family.webp
 ---
 
-![Documents fanned on a desk next to a laptop drop zone](/assets/img/file-viewer-family.webp)
+![The File Viewer share card: a yellow folder icon, the name File Viewer, the line "Fast, single-file, offline-friendly viewers for HTML, Markdown, ePUB, Data & PDF" and file-viewer.us](/assets/img/file-viewer-family.webp)
+
+*Image: [File Viewer](https://file-viewer.us/)*
 
 # The File Viewer Family: Thirteen Apps, Zero Uploads
 

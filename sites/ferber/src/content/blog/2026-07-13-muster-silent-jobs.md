@@ -5,7 +5,9 @@ tags: [homelab, cloudflare, workers, automation, devops]
 thumbnail-img: /assets/img/muster-silent-jobs.webp
 ---
 
-![A roll-call board with one nameplate missing](/assets/img/muster-silent-jobs.webp)
+![A long line of soldiers in camouflage standing at attention in golden morning light](/assets/img/muster-silent-jobs.webp)
+
+*Image: [Stockcake](https://stockcake.com/i/soldiers-standing-aligned_1133603_334543)*
 
 # muster: The Job That Stopped Talking
 

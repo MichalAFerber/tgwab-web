@@ -5,7 +5,9 @@ tags: [obsidian, blog, wiki, devops, homelab]
 thumbnail-img: /assets/img/obsidian-wiki-blog.webp
 ---
 
-![A notebook splitting into a private vault and a public site](/assets/img/obsidian-wiki-blog.webp)
+![A silver laptop beside a closed notebook and a pen on a dark wooden desk, seen from above](/assets/img/obsidian-wiki-blog.webp)
+
+*Image by StartupStockPhotos on [Pixabay](https://pixabay.com/photos/startup-start-up-notebooks-creative-593332/)*
 
 # Publishing an Obsidian Vault as a Wiki and a Blog
 

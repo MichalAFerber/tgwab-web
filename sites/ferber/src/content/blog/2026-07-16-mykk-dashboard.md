@@ -5,7 +5,9 @@ tags: [products, chrome-extension, cloudflare, javascript, privacy]
 thumbnail-img: /assets/img/mykk-dashboard.webp
 ---
 
-![A start-page dashboard of soft widget cards](/assets/img/mykk-dashboard.webp)
+![The MyKK share card: "MyKK, Your browser's start page, reimagined" beside a start page with a clock, calendar, shortcut tiles and a photo of a plane](/assets/img/mykk-dashboard.webp)
+
+*Image: [MyKK](https://mykk.us/)*
 
 # MyKK: A Start Page in One File, Pro in an Extension
 

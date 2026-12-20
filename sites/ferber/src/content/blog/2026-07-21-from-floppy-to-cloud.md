@@ -5,7 +5,9 @@ tags: [memoir, history, cloud, backup, it]
 thumbnail-img: /assets/img/floppy-to-cloud.webp
 ---
 
-![Stack of old floppy disks next to a modern laptop](/assets/img/floppy-to-cloud.webp)
+![An 8-inch black, a 5.25-inch orange and a 3.5-inch blue floppy disk laid together on white](/assets/img/floppy-to-cloud.webp)
+
+*Photo by George Chernilevsky on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Floppy_disk_2009_G1.jpg) (Public domain)*
 
 # From Floppy to Cloud: What 30 Years in IT Taught Me About Trends
 

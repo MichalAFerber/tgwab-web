@@ -5,7 +5,9 @@ tags: [homelab, monitoring, cloudflare, workers, devops]
 thumbnail-img: /assets/img/gatus-herald.webp
 ---
 
-![Three layers of a notification board: lights, a roll call, and blank routing cards](/assets/img/gatus-herald.webp)
+![Rows of server racks glowing with green, blue and red status lights in a dark data center](/assets/img/gatus-herald.webp)
+
+*Image by kewl on [Pixabay](https://pixabay.com/photos/server-room-datacenter-network-90389/)*
 
 # Gatus, muster, herald: One Notification Stack
 

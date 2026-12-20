@@ -5,7 +5,9 @@ tags: [devops, github, standards, agents]
 thumbnail-img: /assets/img/tgwab-standards.webp
 ---
 
-![A rulebook open on a desk in front of a grid of identical small notebooks](/assets/img/tgwab-standards.webp)
+![Tall stacks of loose-leaf paper in open binders on a shelf](/assets/img/tgwab-standards.webp)
+
+*Image by Geisteskerker on [Pixabay](https://pixabay.com/photos/bureaucracy-file-folder-paperwork-2106924/)*
 
 # Standards Across a Hundred Repos
 
