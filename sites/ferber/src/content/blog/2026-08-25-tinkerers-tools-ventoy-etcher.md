@@ -2,12 +2,12 @@
 title: "Must-Have Tools for Tinkerers: Ventoy, Etcher, and Friends"
 description: "The USB and imaging kit I actually reach for — Ventoy for a stick that holds every ISO, Etcher when I need a dumb burn, and the few utilities around them."
 tags: [foss, usb, linux, raspberry-pi, how-to]
-thumbnail-img: /assets/img/ventoy-etcher.webp
+thumbnail-img: /assets/img/ventoy-etcher-usb.webp
 ---
 
-![A Raspberry Pi board connected by cable to a portable SSD, with a blue USB stick and a microSD card beside it and a laptop in the background](/assets/img/ventoy-etcher.webp)
+![Two Raspberry Pi boards in black cases on a desk, cabled to a portable SSD, with a blue network cable plugged in](/assets/img/ventoy-etcher-usb.webp)
 
-*Image: [raspberry.tips](https://raspberry.tips/en/raspberrypi-tutorials/raspberry-pi-backup-guide)*
+*Photo by Jainath Ponnala on [Unsplash](https://unsplash.com/photos/black-and-blue-usb-cable-9wWX_jwDHeM)*
 
 # Must-Have Tools for Tinkerers: Ventoy, Etcher, and Friends
 

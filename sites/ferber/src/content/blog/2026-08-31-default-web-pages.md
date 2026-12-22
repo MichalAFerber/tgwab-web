@@ -5,9 +5,9 @@ tags: [web, history, archive, nginx, iis, open-source]
 thumbnail-img: /assets/img/default-web-pages.webp
 ---
 
-![The Windows Server IIS welcome page with the language tiles filled by faces instead of photos of people](/assets/img/default-web-pages.webp)
+![The stock Windows Server 2012 IIS welcome page: "Welcome" in many languages on blue tiles, with photos of people](/assets/img/default-web-pages.webp)
 
-*Image: Windows Server IIS default page (parody)*
+*Image: Windows Server 2012 IIS default welcome page*
 
 # Default Web Pages: The Splash You Were Never Meant to Keep
 
