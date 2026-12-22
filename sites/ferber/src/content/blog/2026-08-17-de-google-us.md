@@ -5,7 +5,9 @@ tags: [privacy, foss, proton, products]
 thumbnail-img: /assets/img/de-google-us.webp
 ---
 
-![A paper map and a set of keys on a sunlit table](/assets/img/de-google-us.webp)
+![A hand holding a black power plug in front of an empty white wall socket on a white brick wall](/assets/img/de-google-us.webp)
+
+*Photo by Kelly Sikkema on [Unsplash](https://unsplash.com/photos/black-usb-cable-plugged-in-white-electric-socket-7alo7OJVNVw)*
 
 # de-google.us: A Map, Not a Manifesto
 

@@ -5,7 +5,9 @@ tags: [homelab, caddy, nginx, reverse-proxy, docker, ssl]
 thumbnail-img: /assets/img/caddy-vs-npm.webp
 ---
 
-![A handwritten config card on a rack next to a monitor of toggle switches](/assets/img/caddy-vs-npm.webp)
+![Blue Ethernet cables plugged into a network switch](/assets/img/caddy-vs-npm.webp)
+
+*Photo by ShakataGaNai on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Network_switches.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)*
 
 # Caddy vs. Nginx Proxy Manager
 

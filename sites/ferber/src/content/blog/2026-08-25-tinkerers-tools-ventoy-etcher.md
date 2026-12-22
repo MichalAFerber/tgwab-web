@@ -5,7 +5,9 @@ tags: [foss, usb, linux, raspberry-pi, how-to]
 thumbnail-img: /assets/img/ventoy-etcher.webp
 ---
 
-![USB flash drives and a small computer on a bench](/assets/img/ventoy-etcher.webp)
+![A Raspberry Pi board connected by cable to a portable SSD, with a blue USB stick and a microSD card beside it and a laptop in the background](/assets/img/ventoy-etcher.webp)
+
+*Image: [raspberry.tips](https://raspberry.tips/en/raspberrypi-tutorials/raspberry-pi-backup-guide)*
 
 # Must-Have Tools for Tinkerers: Ventoy, Etcher, and Friends
 

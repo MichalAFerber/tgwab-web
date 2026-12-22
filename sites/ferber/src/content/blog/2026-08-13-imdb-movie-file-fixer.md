@@ -5,7 +5,9 @@ tags: [python, plex, media, scripts, homelab]
 thumbnail-img: /assets/img/imdb-movie-file-fixer.webp
 ---
 
-![A messy stack of discs next to a tidy row of identical cases on a shelf](/assets/img/imdb-movie-file-fixer.webp)
+![Black and white photo of shelves packed with rows of DVD and Blu-ray cases](/assets/img/imdb-movie-file-fixer.webp)
+
+*Photo by Isengardt on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Movie_Collection_(160201463).jpeg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)*
 
 # IMDb Movie File Fixer: Names Plex Can Live With
 

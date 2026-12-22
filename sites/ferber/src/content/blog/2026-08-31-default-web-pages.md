@@ -5,7 +5,9 @@ tags: [web, history, archive, nginx, iis, open-source]
 thumbnail-img: /assets/img/default-web-pages.webp
 ---
 
-![A CRT monitor showing color bars and a checkmark beside a stack of old manuals](/assets/img/default-web-pages.webp)
+![The Windows Server IIS welcome page with the language tiles filled by faces instead of photos of people](/assets/img/default-web-pages.webp)
+
+*Image: Windows Server IIS default page (parody)*
 
 # Default Web Pages: The Splash You Were Never Meant to Keep
 

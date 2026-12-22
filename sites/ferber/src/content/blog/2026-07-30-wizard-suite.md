@@ -2,10 +2,12 @@
 title: "The Wizard Suite: Small Tools, One Billing Shape"
 description: "CopyWizard is the idea. ResizeWizard already ships. Capture, Text, and Upload share the rules — free does the job, Pro is $3/year, and they share no code."
 tags: [products, chrome-extension, javascript, privacy]
-thumbnail-img: /assets/img/wizard-suite-products.webp
+thumbnail-img: /assets/img/wizard-suite.webp
 ---
 
-![The five Wizard Suite app icons in a row: CopyWizard, ResizeWizard, CaptureWizard, TextWizard, and UploadWizard](/assets/img/wizard-suite-products.webp)
+![The five Wizard Suite app icons in a row: CopyWizard, ResizeWizard, CaptureWizard, TextWizard, and UploadWizard](/assets/img/wizard-suite.webp)
+
+*Image: [TechGuyWithABeard](https://techguywithabeard.com/)*
 
 # The Wizard Suite: Small Tools, One Billing Shape
 

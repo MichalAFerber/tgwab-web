@@ -5,7 +5,9 @@ tags: [macos, homelab, workstation, raspberry-pi, devops]
 thumbnail-img: /assets/img/developer-setup.webp
 ---
 
-![Mac mini on a clean desk with a small homelab rack in the background](/assets/img/developer-setup.webp)
+![Close-up of a home lab rack with a network switch, patch cables, a Netgate firewall and storage drives](/assets/img/developer-setup.webp)
+
+*Photo by Michal Ferber*
 
 # My Developer Setup: Mac Mini, a Pair of Pis, and a Homelab
 

@@ -5,7 +5,9 @@ tags: [github, javascript, open-source, tools]
 thumbnail-img: /assets/img/github-tree-browser.webp
 ---
 
-![Manila folders branching like a tree in front of a laptop showing an abstract node graph](/assets/img/github-tree-browser.webp)
+![GitHub repository card for MichalAFerber/github-tree-browser: "Single-file, client-only GitHub repo tree browser for GitHub Pages."](/assets/img/github-tree-browser.webp)
+
+*Image: [GitHub Tree Browser](https://github.com/MichalAFerber/github-tree-browser)*
 
 # GitHub Tree Browser: Clone Nothing
 

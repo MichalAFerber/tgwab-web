@@ -5,7 +5,9 @@ tags: [homelab, analytics, plausible, privacy, self-hosted]
 thumbnail-img: /assets/img/plausible-self-hosted.webp
 ---
 
-![Blank graph paper and a pencil on a wooden desk, no numbers drawn](/assets/img/plausible-self-hosted.webp)
+![Plausible Analytics dashboard for plausible.io with visitor stats and a line chart of unique visitors from 3 Aug to 30 Aug](/assets/img/plausible-self-hosted.webp)
+
+*Image: [Plausible Analytics](https://plausible.io/docs/guided-tour)*
 
 # Plausible, Self-Hosted, Not Another Tracker
 

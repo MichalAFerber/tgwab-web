@@ -5,7 +5,9 @@ tags: [reference, docs, open-source, linux, macos]
 thumbnail-img: /assets/img/cheatsheets.webp
 ---
 
-![Blank reference cards fanned on a desk next to a keyboard and coffee](/assets/img/cheatsheets.webp)
+![GitHub repository card for MichalAFerber/cheatsheets: "Clean, privacy-first developer cheatsheets — web, PDF & Markdown"](/assets/img/cheatsheets.webp)
+
+*Image: [Cheatsheets on GitHub](https://github.com/MichalAFerber/cheatsheets)*
 
 # Cheatsheets I Can Print
 

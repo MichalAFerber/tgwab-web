@@ -5,7 +5,9 @@ tags: [history, internet, memoir, retro]
 thumbnail-img: /assets/img/forgotten-90s-internet.webp
 ---
 
-![CRT monitor with a text-mode BBS screen](/assets/img/forgotten-90s-internet.webp)
+![A vintage Atari home computer, a modem and an orange rotary telephone on a desk](/assets/img/forgotten-90s-internet.webp)
+
+*Photo by Wolfgang Stief on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atari_800XL_with_Modem.jpg) (CC0)*
 
 # The Forgotten Internet Tools of the '90s
 

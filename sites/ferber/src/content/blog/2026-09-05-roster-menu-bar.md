@@ -5,7 +5,9 @@ tags: [homelab, macos, launchd, muster, python]
 thumbnail-img: /assets/img/roster-menu-bar.webp
 ---
 
-![A wooden job board in a menu-bar strip, one nameplate still unmarked](/assets/img/roster-menu-bar.webp)
+![Close-up of financial newspaper pages with tables of rates, prices and fund performance](/assets/img/roster-menu-bar.webp)
+
+*Photo by Annie Spratt on [Unsplash](https://unsplash.com/photos/a-close-up-of-a-paper-with-numbers-on-it-tuJ3tXSayco)*
 
 # Roster: The Menu That Shows the Gap
 
