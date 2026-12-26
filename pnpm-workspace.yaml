@@ -31,6 +31,10 @@ overrides:
   # fix. 4.x drops the isTag re-export css-select's default adapter needs;
   # svgo always passes its own adapter, so nothing here uses the default.
   domutils: "^4.1.0"
+  # css-what <8.1.0 carries GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, and
+  # GHSA-9j36-46c5-8qff, reached through astro>svgo, whose ^7 never gets the
+  # 8.1.0 fix. 8.x ships only ES modules, which svgo's two builds both load.
+  css-what: "^8.1.0"
 # pnpm 11 blocks postinstall scripts by default; these two are required builders.
 allowBuilds:
   esbuild: true
