@@ -39,7 +39,7 @@ test.beforeEach(async ({ page }) => {
       (window as any).__spv.push(`${e.violatedDirective}: ${e.blockedURI}`),
     );
   });
-  await page.route('**/plausible.thompsonblack.us/**', (route) =>
+  await page.route('**/plausible.tgwab.us/**', (route) =>
     route.fulfill({ status: 200, contentType: 'application/javascript', body: '' }),
   );
   // Cal.com's embed.js is the one other fetched external — stub it too, or
