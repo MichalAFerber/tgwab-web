@@ -335,3 +335,46 @@ test('every sitemap entry carries a valid lastmod (§11)', async ({ request }, t
   }
   if (testInfo.project.name === 'ferber') expect(posts, 'no dated post in the sitemap').toBeGreaterThan(0);
 });
+
+// The policy is one line in _headers, and nothing else notices when a host drops out of
+// it: the form then says "Network error." and the visitor counter stops. So send the form
+// and count the visit, with stand-ins for the three outside services.
+test('the policy lets the contact form and the visitor counter through', async ({ page }) => {
+  const mail: Record<string, string>[] = [];
+  let visits = 0;
+  const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+  await page.route('https://challenges.cloudflare.com/**', (route) =>
+    route.fulfill({
+      contentType: 'application/javascript',
+      body: `document.querySelector('.cf-turnstile').innerHTML = '<input type="hidden" name="cf-turnstile-response" value="stand-in">';`,
+    }),
+  );
+  // Like the real script, it posts to the host it came from.
+  await page.route('**/plausible.tgwab.us/**', (route) => {
+    if (new URL(route.request().url()).pathname !== '/api/event')
+      return route.fulfill({
+        contentType: 'application/javascript',
+        body: `fetch(new URL('/api/event', document.currentScript.src), { method: 'POST', body: '{}' }).catch(() => {});`,
+      });
+    visits++;
+    return route.fulfill({ status: 202, headers: cors, body: 'ok' });
+  });
+  await page.route('https://mailer.tgwab.us/**', (route) => {
+    mail.push(route.request().postDataJSON());
+    return route.fulfill({ status: 200, headers: cors, json: { sent: true } });
+  });
+
+  await page.goto('/contact/');
+  const form = page.locator('[data-contact-form]');
+  await form.locator('[name=name]').fill('Pat Doe');
+  await form.locator('[name=email]').fill('pat@example.test');
+  await form.locator('[name=subject]').fill('Test');
+  await form.locator('[name=details]').fill('A made-up message');
+  await form.locator('button[type=submit]').click();
+
+  await expect(form.locator('[data-status]')).toContainText('Sent');
+  expect(mail).toHaveLength(1);
+  expect(mail[0]).toMatchObject({ email: 'pat@example.test', message: 'A made-up message' });
+  await expect.poll(() => visits, { message: 'no visit reached Plausible' }).toBe(1);
+  expect(await page.evaluate(() => (window as any).__spv)).toEqual([]);
+});
