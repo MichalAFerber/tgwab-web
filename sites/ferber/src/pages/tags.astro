@@ -72,7 +72,8 @@ const slugify = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-
 
   .tag-cloud a {
     --tag-size: 1rem;
-    font-size: var(--tag-size);
+    /* a much-used tag stays inside a phone's window */
+    font-size: min(var(--tag-size), 12vw);
     text-decoration: none;
     color: var(--ink-soft);
     border: 1px solid var(--line);
@@ -95,6 +96,10 @@ const slugify = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-
     padding: var(--space-6);
     display: grid;
     gap: var(--space-4);
+  }
+
+  .tag-group h2 {
+    overflow-wrap: anywhere;
   }
 
   .tag-group ul {
