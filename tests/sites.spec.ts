@@ -69,6 +69,39 @@ test('home loads under production CSP, no unexpected console errors', async ({ p
   expect(errors, `Unexpected console errors:\n${errors.join('\n')}`).toHaveLength(0);
 });
 
+// Pages that show something from outside, or a document in a frame. Each once shipped
+// with that part refused by the policy: a blank where the reader expected it.
+const EMBEDS: Record<string, string[]> = {
+  ferber: [
+    '/2022-10-26-how-to-the-new-admin-on-demand-feature-in-the-mosyle-mdm/',
+    '/2024-07-23-hello-world/',
+    '/2024-09-09-how-to-build-a-raspberry-pi-camera-for-seamless-webrtc-streaming/',
+    '/2025-07-07-custom-linux-welcome-message/',
+  ],
+  ferberme: ['/history/'],
+};
+
+test('nothing on a page with an embed is refused', async ({ page }, testInfo) => {
+  const paths = EMBEDS[testInfo.project.name] ?? [];
+  test.skip(paths.length === 0, 'no embeds on this site');
+  // Outside hosts answer here, so only the policy decides what loads.
+  await page.route(/^https:/, (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '' }));
+  const errors = collectConsoleErrors(page);
+  for (const path of paths) {
+    await page.goto(path);
+    for (const frame of await page.locator('main iframe').all()) await frame.scrollIntoViewIfNeeded();
+    await page.waitForLoadState('networkidle');
+    const refused = errors.filter(isCSPViolation);
+    expect(refused, `${path} refused:\n${refused.join('\n')}`).toHaveLength(0);
+  }
+  // CI's Chromium has no PDF viewer and doesn't say when a framed PDF refuses, so ask its headers.
+  if (testInfo.project.name === 'ferberme') {
+    const pdf = await page.request.get('/assets/docs/Ferber_Germany_History.pdf');
+    expect(pdf.headers()['x-frame-options']).toBe('SAMEORIGIN');
+    expect(pdf.headers()['content-security-policy']).toContain("frame-ancestors 'self'");
+  }
+});
+
 test('search returns local results under CSP', async ({ page }, testInfo) => {
   const { searchQuery } = PER_SITE[testInfo.project.name];
   const errors = collectConsoleErrors(page);

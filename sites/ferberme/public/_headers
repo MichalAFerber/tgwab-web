@@ -12,6 +12,19 @@
   Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://plausible.tgwab.us https://app.cal.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://app.cal.com; font-src 'self' data:; connect-src 'self' https://michalferber.me https://techguywithabeard.com https://michalferber.dev https://kj4dia.me https://ferber.me https://plausible.tgwab.us https://mailer.tgwab.us https://app.cal.com; frame-src https://challenges.cloudflare.com https://app.cal.com; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
   ! Access-Control-Allow-Origin
 
+# This page shows our own PDF in a frame. The policy is the one above plus 'self' in
+# frame-src; change both together.
+/history/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://plausible.tgwab.us https://app.cal.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://app.cal.com; font-src 'self' data:; connect-src 'self' https://michalferber.me https://techguywithabeard.com https://michalferber.dev https://kj4dia.me https://ferber.me https://plausible.tgwab.us https://mailer.tgwab.us https://app.cal.com; frame-src 'self' https://challenges.cloudflare.com https://app.cal.com; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+
+# The PDF itself must allow this site to frame it.
+/assets/docs/Ferber_Germany_History.pdf
+  ! X-Frame-Options
+  X-Frame-Options: SAMEORIGIN
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'self'
+
 # Multisite search: the sister sites fetch this site's Pagefind index —
 # a deliberate, recorded §12 deviation scoped to this path only.
 /pagefind/*
