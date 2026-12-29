@@ -24,31 +24,46 @@ const MIME = {
   '.ico': 'image/x-icon',
   '.webmanifest': 'application/manifest+json',
   '.woff2': 'font/woff2',
+  '.pdf': 'application/pdf',
+  '.webp': 'image/webp',
   '.wasm': 'application/wasm',
   '.pf_meta': 'application/octet-stream',
   '.pf_fragment': 'application/octet-stream',
   '.pf_index': 'application/octet-stream',
 };
 
-// Parse the `/*` block of dist/_headers into a header map (the CSP etc.).
-async function loadHeaders() {
-  const map = {};
+// Parse dist/_headers into its rules: { path, unset, set }. Absolute-URL rules
+// (the *.pages.dev noindex) never match here and are skipped.
+async function loadRules() {
+  const rules = [];
   try {
     const raw = await readFile(join(ROOT, '_headers'), 'utf8');
-    let inGlob = false;
     for (const line of raw.split('\n')) {
-      if (!line.trim()) continue;
-      if (!line.startsWith(' ') && !line.startsWith('\t')) {
-        inGlob = line.trim() === '/*';
+      if (!line.trim() || line.startsWith('#')) continue;
+      if (!/^\s/.test(line)) {
+        rules.push({ path: line.trim(), unset: [], set: [] });
         continue;
       }
-      if (inGlob) {
-        const i = line.indexOf(':');
-        if (i > -1) map[line.slice(0, i).trim()] = line.slice(i + 1).trim();
-      }
+      const text = line.trim();
+      const i = text.indexOf(':');
+      if (text.startsWith('! ')) rules.at(-1).unset.push(text.slice(2).trim().toLowerCase());
+      else if (i > -1) rules.at(-1).set.push([text.slice(0, i).trim().toLowerCase(), text.slice(i + 1).trim()]);
     }
   } catch {
     console.warn(`[serve-with-csp] no ${SITE} dist/_headers found — serving without CSP`);
+  }
+  return rules.filter((r) => r.path.startsWith('/'));
+}
+
+// Pages applies every rule that matches, in file order. "! Name" removes what an
+// earlier rule set; a name set twice is joined with a comma.
+function headersFor(pathname) {
+  const map = {};
+  for (const { path, unset, set } of rules) {
+    const hit = path.endsWith('*') ? pathname.startsWith(path.slice(0, -1)) : pathname === path;
+    if (!hit) continue;
+    for (const name of unset) delete map[name];
+    for (const [name, value] of set) map[name] = map[name] ? `${map[name]}, ${value}` : value;
   }
   return map;
 }
@@ -72,13 +87,14 @@ async function resolveFile(pathname) {
   }
 }
 
-const headers = await loadHeaders();
+const rules = await loadRules();
 
 createServer(async (req, res) => {
   const { file, status } = await resolveFile(req.url ?? '/');
+  const headers = headersFor(new URL(req.url ?? '/', 'http://localhost').pathname);
   try {
     const body = await readFile(file);
-    res.writeHead(status, { ...headers, 'Content-Type': MIME[extname(file)] ?? 'application/octet-stream' });
+    res.writeHead(status, { ...headers, 'content-type': MIME[extname(file)] ?? 'application/octet-stream' });
     res.end(body);
   } catch {
     res.writeHead(500, headers);

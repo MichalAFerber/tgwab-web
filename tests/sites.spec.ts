@@ -39,7 +39,7 @@ test.beforeEach(async ({ page }) => {
       (window as any).__spv.push(`${e.violatedDirective}: ${e.blockedURI}`),
     );
   });
-  await page.route('**/plausible.thompsonblack.us/**', (route) =>
+  await page.route('**/plausible.tgwab.us/**', (route) =>
     route.fulfill({ status: 200, contentType: 'application/javascript', body: '' }),
   );
   // Cal.com's embed.js is the one other fetched external — stub it too, or
@@ -67,6 +67,39 @@ test('home loads under production CSP, no unexpected console errors', async ({ p
   const spv = await page.evaluate(() => (window as any).__spv as string[]);
   expect(spv, `securitypolicyviolation events:\n${spv.join('\n')}`).toHaveLength(0);
   expect(errors, `Unexpected console errors:\n${errors.join('\n')}`).toHaveLength(0);
+});
+
+// Pages that show something from outside, or a document in a frame. Each once shipped
+// with that part refused by the policy: a blank where the reader expected it.
+const EMBEDS: Record<string, string[]> = {
+  ferber: [
+    '/2022-10-26-how-to-the-new-admin-on-demand-feature-in-the-mosyle-mdm/',
+    '/2024-07-23-hello-world/',
+    '/2024-09-09-how-to-build-a-raspberry-pi-camera-for-seamless-webrtc-streaming/',
+    '/2025-07-07-custom-linux-welcome-message/',
+  ],
+  ferberme: ['/history/'],
+};
+
+test('nothing on a page with an embed is refused', async ({ page }, testInfo) => {
+  const paths = EMBEDS[testInfo.project.name] ?? [];
+  test.skip(paths.length === 0, 'no embeds on this site');
+  // Outside hosts answer here, so only the policy decides what loads.
+  await page.route(/^https:/, (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '' }));
+  const errors = collectConsoleErrors(page);
+  for (const path of paths) {
+    await page.goto(path);
+    for (const frame of await page.locator('main iframe').all()) await frame.scrollIntoViewIfNeeded();
+    await page.waitForLoadState('networkidle');
+    const refused = errors.filter(isCSPViolation);
+    expect(refused, `${path} refused:\n${refused.join('\n')}`).toHaveLength(0);
+  }
+  // CI's Chromium has no PDF viewer and doesn't say when a framed PDF refuses, so ask its headers.
+  if (testInfo.project.name === 'ferberme') {
+    const pdf = await page.request.get('/assets/docs/Ferber_Germany_History.pdf');
+    expect(pdf.headers()['x-frame-options']).toBe('SAMEORIGIN');
+    expect(pdf.headers()['content-security-policy']).toContain("frame-ancestors 'self'");
+  }
 });
 
 test('search returns local results under CSP', async ({ page }, testInfo) => {
@@ -334,4 +367,47 @@ test('every sitemap entry carries a valid lastmod (§11)', async ({ request }, t
     }
   }
   if (testInfo.project.name === 'ferber') expect(posts, 'no dated post in the sitemap').toBeGreaterThan(0);
+});
+
+// The policy is one line in _headers, and nothing else notices when a host drops out of
+// it: the form then says "Network error." and the visitor counter stops. So send the form
+// and count the visit, with stand-ins for the three outside services.
+test('the policy lets the contact form and the visitor counter through', async ({ page }) => {
+  const mail: Record<string, string>[] = [];
+  let visits = 0;
+  const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+  await page.route('https://challenges.cloudflare.com/**', (route) =>
+    route.fulfill({
+      contentType: 'application/javascript',
+      body: `document.querySelector('.cf-turnstile').innerHTML = '<input type="hidden" name="cf-turnstile-response" value="stand-in">';`,
+    }),
+  );
+  // Like the real script, it posts to the host it came from.
+  await page.route('**/plausible.tgwab.us/**', (route) => {
+    if (new URL(route.request().url()).pathname !== '/api/event')
+      return route.fulfill({
+        contentType: 'application/javascript',
+        body: `fetch(new URL('/api/event', document.currentScript.src), { method: 'POST', body: '{}' }).catch(() => {});`,
+      });
+    visits++;
+    return route.fulfill({ status: 202, headers: cors, body: 'ok' });
+  });
+  await page.route('https://mailer.tgwab.us/**', (route) => {
+    mail.push(route.request().postDataJSON());
+    return route.fulfill({ status: 200, headers: cors, json: { sent: true } });
+  });
+
+  await page.goto('/contact/');
+  const form = page.locator('[data-contact-form]');
+  await form.locator('[name=name]').fill('Pat Doe');
+  await form.locator('[name=email]').fill('pat@example.test');
+  await form.locator('[name=subject]').fill('Test');
+  await form.locator('[name=details]').fill('A made-up message');
+  await form.locator('button[type=submit]').click();
+
+  await expect(form.locator('[data-status]')).toContainText('Sent');
+  expect(mail).toHaveLength(1);
+  expect(mail[0]).toMatchObject({ email: 'pat@example.test', message: 'A made-up message' });
+  await expect.poll(() => visits, { message: 'no visit reached Plausible' }).toBe(1);
+  expect(await page.evaluate(() => (window as any).__spv)).toEqual([]);
 });

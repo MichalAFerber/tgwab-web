@@ -14,4 +14,12 @@ As a tech enthusiast, I couldn’t resist diving into the collaboration between 
 
 After downloading and installing Standard Notes on my Mac, I stumbled upon Listed—a free tool integrated with Standard Notes. Naturally, I had to give it a shot. And so, here I am.
 
-<script src="https://gist.github.com/yousinix/3c466bc3c32c4ae5c9b36d1266b913d8.js"></script>
+```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World");
+    }
+}
+```
+
+Code: [Hello World.java, a gist by yousinix](https://gist.github.com/yousinix/3c466bc3c32c4ae5c9b36d1266b913d8)
