@@ -51,7 +51,7 @@ libcamera-hello --list-cameras
 
 You should see output similar to this:
 
-![libcamera-hello command output on Raspberry Pi](/assets/img/libcamera-hello-output.webp)
+![libcamera-hello command output on Raspberry Pi](https://i.ibb.co/Lr9gD1j/libcamera-hello.png)
 
 ## 5. Download and uncompress MediaMTX
 
@@ -119,7 +119,7 @@ sudo systemctl status mediamtx
 
 The status output should look something like this:
 
-![WebRTC streaming service status output](/assets/img/mediamtx-service-status.webp)
+![WebRTC streaming service status output](https://i.ibb.co/WfwyDXc/service-status.png)
 
 ## 11. If you encounter any errors, check the service log file
 
@@ -135,6 +135,6 @@ http://yourIPaddress:8889/cam
 
 You should see a live video feed.
 
-![Live Raspberry Pi camera feed via WebRTC](/assets/img/raspberry-pi-camera-webrtc-feed.webp)
+![Live Raspberry Pi camera feed via WebRTC](https://i.ibb.co/NsfJRCs/camera-feed.png)
 
 Hope this helps!

@@ -27,6 +27,8 @@ You’ll get:
 
 ### 🔧 Optional One-Step Installer
 
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+
 Want to skip the manual setup?
 
 Just run the installer script directly from the repo:
