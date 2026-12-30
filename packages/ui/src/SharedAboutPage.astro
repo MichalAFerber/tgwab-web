@@ -232,10 +232,10 @@ const timeline = [
       <ol class="timeline">
         {timeline.map((entry) => (
           <li>
-            <h3>{entry.role}</h3>
-            <p class="meta">{entry.company} • {entry.location}</p>
+            {entry.role && <h3>{entry.role}</h3>}
+            <p class="meta">{entry.location ? `${entry.company} • ${entry.location}` : entry.company}</p>
             <p class="meta">{entry.period}</p>
-            <p>{entry.summary}</p>
+            {entry.summary && <p>{entry.summary}</p>}
           </li>
         ))}
       </ol>
